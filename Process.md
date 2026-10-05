@@ -85,33 +85,33 @@ Decide on the time and place of your regular Stand-Up meetings; these meetings a
 
 | Jour | Heure | Salle | 
  | ----- | ----- | ----- | 
-| Lundi |  |  | 
-| ? |  |  | 
+| Monday | 14h | Depends on the availability | 
+| Wednesday | 14h  | Online | 
 
 ## Time Budget
 
 | Membre | Time Budget | 
  | ----- | ----- | 
-| Ermias Berhe |  | 
-| Florian Schreiber |  | 
-| Hao Tuan Nguyen |  | 
-| Alex |  | 
-| Augustin |  | 
-| Valentin |  | 
-| Aurélien Bonnet |  | 
+| Ermias Berhe | 17h | 
+| Florian Schreiber | 17h | 
+| Hao Tuan Nguyen | 17h | 
+| Alex | 17h | 
+| Augustin | 17h | 
+| Valentin | 17h | 
+| Aurélien Bonnet | 17h | 
 
 ## Scrum Master and Product Owner Rotation
 
 | Sprint | Scrum Master | Product Owner | 
  | ----- | ----- | ----- | 
 | Sprint 1 | Valentin | Ermias | 
-| Sprint 2 |  |  | 
-| Sprint 3 |  |  | 
-| Sprint 4 |  |  | 
-| Sprint 5 |  |  | 
-| Sprint 6 |  |  | 
-| Sprint 7 |  |  | 
-| Sprint 8 |  |  | 
-| Sprint 9 |  |  | 
-| Sprint 10 |  |  | 
+| Sprint 2 | Hao Tuan | Alex | 
+| Sprint 3 | Florian | Augustin | 
+| Sprint 4 | Aurelien | Ermias | 
+| Sprint 5 | Valentin | Hao Tuan | 
+| Sprint 6 | Alex | Florian | 
+| Sprint 7 | Augustin | Aurelien | 
+| Sprint 8 | Ermias | Valentin | 
+| Sprint 9 | Hao Tuan | Alex | 
+| Sprint 10 | Florian | Augustin | 
 
