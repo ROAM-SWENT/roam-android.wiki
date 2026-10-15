@@ -6,7 +6,7 @@ install it on your Android phone.
 ## Getting the APK from GitHub Actions
 
 > **Shortcut:** the most recent stable build is available here:
-> [Build APK – latest M1 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/38740472791/artifacts/11976186773)
+> [Build APK – latest M1 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/38742401529/artifacts/11976477617)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
 
