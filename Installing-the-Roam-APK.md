@@ -8,7 +8,7 @@ install it on your Android phone.
 > **Note:** You must be logged into a GitHub account to download the app.
 
 > **Shortcut:** the most recent stable build is available here:
-> [Build APK – latest M1 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/38755685704/artifacts/11984155021)
+> [Build APK – latest M1 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/38802610847/artifacts/12004558189)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
 
