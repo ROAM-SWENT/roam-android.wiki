@@ -26,14 +26,6 @@ To ensure high code quality, minimize bugs, and foster knowledge sharing, our te
 
 * **Critique Code, Not People:** Always frame your feedback around the code itself, maintaining a respectful and constructive tone toward the author.
 
-* **Use Standardized Prefixes:** Categorize your comments using consistent prefixes so the author knows how to prioritize them. Examples include:
-
-  * `[Important]` - Must be addressed before merging (e.g., bugs, architectural flaws).
-
-  * `[Question]` - Requires clarification from the author.
-
-  * `[Nitpick]` - Minor formatting or style suggestions that don't block the merge.
-
 * **Highlight the Positives:** Code reviews aren't just for finding errors. If the author wrote a particularly elegant function or refactored an ugly piece of code, leave a comment to acknowledge their good work!
 
 ## Communication Protocol for Complex Merges and Conflicts
