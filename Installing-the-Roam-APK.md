@@ -1,22 +1,22 @@
 # Downloading and Installing the Roam APK
 
-The latest APK is built automatically by GitHub Actions on every update to the `M2` milestone branch. This page explains how to find and install it on your Android phone.
+The latest APK is built automatically by GitHub Actions on every update to the `M3` milestone branch. This page explains how to find and install it on your Android phone.
 
 ## Getting the APK from GitHub Actions
 
 > **Note:** You must be logged into a GitHub account to download artifacts from GitHub Actions.
 > 
 >**Shortcut:** the most recent stable build will be available here once built:
-> [Build APK – latest M2 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/44576313943/artifacts/14557078383)
+> [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/45484437440/artifacts/14963528178)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
 
 1. Open the [Roam repository on GitHub](https://github.com/ROAM-SWENT/roam-android).
 2. Click the **Actions** tab (top bar).
 3. In the left sidebar, select **Build APK** under "All Workflows".
-4. Filter by branch **M2** (or click the topmost run on `M2` with a green checkmark).
+4. Filter by branch **M3** (or click the topmost run on `M3` with a green checkmark).
 5. On the workflow run page, scroll down to the **Artifacts** section at the bottom.
-6. Click **Roam-M2-APK** to download the `.zip` archive containing `app-debug.apk`.
+6. Click **Roam-M3-APK** to download the `.zip` archive containing `app-debug.apk`.
 7. Extract `app-debug.apk` and open it on your phone (or transfer it from your computer).
 
 ## Installing on your Android phone
