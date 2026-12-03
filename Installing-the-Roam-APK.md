@@ -7,7 +7,7 @@ The latest APK is built automatically by GitHub Actions on every update to the `
 > **Note:** You must be logged into a GitHub account to download artifacts from GitHub Actions.
 > 
 >**Shortcut:** the most recent stable build will be available here once built:
-> [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/45484437440/artifacts/14963528178)
+> [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/47129483805/artifacts/15734927484)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
 
