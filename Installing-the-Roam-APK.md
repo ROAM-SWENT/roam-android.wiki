@@ -29,12 +29,3 @@ The latest APK is built automatically by GitHub Actions on every update to the `
    **Settings → Apps → Special app access → Install unknown apps** → toggle allow.
 4. If Google Play Protect displays a prompt stating the app is from an unknown developer, tap **More details → Install anyway**.
 5. Launch Roam and sign in with your Google account.
-
-## Milestone 2 Highlights
-
-- **Explore & Saved Monuments**: Interactive map view, monument markers, and photo card details.
-- **Collection & Real-Time Search**: Saved tourist guides with instant keyword and typo-tolerant search, plus favorite filters.
-- **Social & Friends**: Search unique usernames, send/accept friend requests, and manage friends.
-- **French Localization**: Complete French translation and in-app language switcher under Settings (English / Français).
-- **Dark Mode**: Complete system and in-app theme support across all screens.
-- **Offline Reliability**: Graceful offline detection, offline action gating, and local caching.
