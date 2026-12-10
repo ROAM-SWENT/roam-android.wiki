@@ -1,12 +1,22 @@
 # Downloading and Installing the Roam APK
 
-The latest APK is built automatically by GitHub Actions on every update to the `M3` milestone branch. This page explains how to find and install it on your Android phone.
+Roam debug APKs are built automatically by GitHub Actions — both as a rolling pre-release on every push to `main`, and as workflow artifacts on the `M3` milestone branch. This page explains how to download and install the app on your Android phone.
 
-## Getting the APK from GitHub Actions
+## Latest `main` build (GitHub Releases)
+
+Every push to `main` publishes a debug APK directly to GitHub Releases (no `.zip` extraction required):
+
+1. Open the [Latest `main` build release page](https://github.com/ROAM-SWENT/roam-android/releases/tag/latest-main).
+2. Under **Assets**, tap `roam-debug-<commit>.apk` to download it to your phone.
+3. Follow the installation steps below.
+
+> **Note:** This is the latest development build from `main`. For the `M3` milestone build, see the GitHub Actions section below.
+
+## Getting the `M3` build from GitHub Actions
 
 > **Note:** You must be logged into a GitHub account to download artifacts from GitHub Actions.
-> 
->**Shortcut:** the most recent stable build will be available here once built:
+>
+> **Shortcut:** the most recent stable `M3` build will be available here once built:
 > [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/47129483805/artifacts/15734927484)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
@@ -24,7 +34,7 @@ The latest APK is built automatically by GitHub Actions on every update to the `
 1. **If an earlier version of Roam is already installed, uninstall it first:**
    **Settings → Apps → Roam → Uninstall**.
    *(Android may refuse to update over an older build signed with a different key, showing "App not installed".)*
-2. Tap the `app-debug.apk` file on your device.
+2. Tap the downloaded `.apk` file on your device (`roam-debug-<commit>.apk` or `app-debug.apk`).
 3. If prompted, grant permission to install unknown apps from your file browser / browser:
    **Settings → Apps → Special app access → Install unknown apps** → toggle allow.
 4. If Google Play Protect displays a prompt stating the app is from an unknown developer, tap **More details → Install anyway**.
