@@ -17,7 +17,7 @@ Every push to `main` publishes a debug APK directly to GitHub Releases (no `.zip
 > **Note:** You must be logged into a GitHub account to download artifacts from GitHub Actions.
 >
 > **Shortcut:** the most recent stable `M3` build will be available here once built:
-> [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/47129483805/artifacts/15734927484)
+> [Build APK – latest M3 run](https://github.com/ROAM-SWENT/roam-android/actions/runs/48651979390/artifacts/16458252704)
 >
 > If this link points to an older run, follow the steps below to grab the newest one.
 
